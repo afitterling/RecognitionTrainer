@@ -14,7 +14,14 @@ function randomFrom<T>(arr: T[]) {
 
 function generateGermanPlate() {
   // Simple realistic-ish German plate generator: City code (1-3 letters), 1-2 letters, 1-4 digits
-  const cityCodes = ["B", "M", "HH", "F", "S", "K", "L", "D", "HB", "E"];
+  const cityCodes = [
+    "B","M","HH","S","F","K","L","D","HB","E",
+    "AC","A","AA","AB","AN","BA","BI","BO","BN","BS",
+    "C","DD","DO","DU","ER","ES","FF","GI","GOE","G",
+    "H","HD","HN","HR","HRO","HST","KA","KS","KE","KEL",
+    "MA","MS","MZ","N","ND","OL","PF","R","RE","RO",
+    "SD","SHG","ST","TR","W","WL","WOB","ZW","NA","HB",
+  ];
   const letters = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
 
   const city = randomFrom(cityCodes);
